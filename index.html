@@ -1,0 +1,417 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101b3c">
+  <meta name="description" content="A practical guide to interdisciplinary projects in middle school: examples, planning, assessment, benefits, and teacher collaboration.">
+  <title>Interdisciplinary Projects in Middle School</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --ink: #101b3c;
+      --muted: #53617c;
+      --paper: #f8f9ff;
+      --white: #fff;
+      --line: #e0e6f3;
+      --blue: #d8ebff;
+      --lilac: #eadcff;
+      --mint: #d9f4e7;
+      --yellow: #fff1bf;
+      --peach: #ffe1d2;
+      --pink: #ffe0ed;
+      --shadow: 0 14px 38px rgba(26, 44, 86, .09);
+      --radius: 24px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 90px; }
+    body { margin: 0; color: var(--ink); background: var(--paper); font-family: "DM Sans", sans-serif; line-height: 1.58; }
+    a { color: inherit; }
+    .skip-link { position: absolute; left: -999px; top: 1rem; z-index: 20; background: #fff; padding: .8rem 1rem; border-radius: 10px; }
+    .skip-link:focus { left: 1rem; }
+    .topbar { position: sticky; top: 0; z-index: 10; background: rgba(248,249,255,.93); border-bottom: 1px solid rgba(214,223,239,.8); backdrop-filter: blur(12px); }
+    .nav { width: min(1180px, calc(100% - 32px)); min-height: 68px; margin: auto; display: flex; justify-content: space-between; align-items: center; gap: 1rem; }
+    .brand { display: flex; align-items: center; gap: .65rem; text-decoration: none; font-family: Nunito, sans-serif; font-weight: 900; letter-spacing: -.03em; }
+    .brand-mark { width: 36px; height: 36px; display: grid; place-items: center; border-radius: 12px; color: white; background: var(--ink); font-size: 1.15rem; }
+    .nav-links { display: flex; gap: .3rem; align-items: center; }
+    .nav-links a { font-size: .88rem; font-weight: 700; color: var(--muted); text-decoration: none; padding: .55rem .7rem; border-radius: 10px; }
+    .nav-links a:hover, .nav-links a:focus-visible { background: #eaf0ff; color: var(--ink); }
+    .menu-button { display: none; border: 1px solid var(--line); border-radius: 10px; background: white; color: var(--ink); font: inherit; font-weight: 700; padding: .55rem .8rem; }
+    main { overflow: hidden; }
+    .hero { position: relative; padding: clamp(4rem, 9vw, 7rem) 16px 4rem; text-align: center; background: radial-gradient(ellipse at 8% 8%, rgba(216,235,255,.85), transparent 32%), radial-gradient(ellipse at 92% 12%, rgba(234,220,255,.8), transparent 32%), linear-gradient(180deg,#fff 0%,var(--paper) 100%); }
+    .hero-inner { width: min(920px, 100%); margin: auto; }
+    .eyebrow { display: inline-flex; align-items: center; gap: .5rem; padding: .4rem .8rem; border: 1px solid #d8dff0; border-radius: 999px; background: rgba(255,255,255,.8); color: #52617f; text-transform: uppercase; letter-spacing: .1em; font-size: .72rem; font-weight: 800; }
+    h1,h2,h3,h4,p { margin-top: 0; }
+    h1,h2,h3 { font-family: Nunito, sans-serif; line-height: 1.12; letter-spacing: -.035em; }
+    h1 { max-width: 850px; margin: 1rem auto .8rem; font-size: clamp(2.7rem, 7vw, 5.4rem); font-weight: 900; }
+    .gradient-text { background: linear-gradient(105deg,#15244d 12%,#5263aa 53%,#9265c5); color: transparent; -webkit-background-clip: text; background-clip: text; }
+    .hero-sub { margin: 0 auto; max-width: 760px; color: var(--muted); font-size: clamp(1.05rem,2.4vw,1.35rem); }
+    .hero-actions { display: flex; justify-content: center; flex-wrap: wrap; gap: .7rem; margin: 1.65rem 0 2rem; }
+    .button { display: inline-flex; align-items: center; justify-content: center; text-decoration: none; font-weight: 800; border-radius: 13px; padding: .8rem 1.1rem; transition: transform .18s ease, box-shadow .18s ease; }
+    .button:hover { transform: translateY(-2px); }
+    .button-primary { color: white; background: var(--ink); box-shadow: 0 8px 20px rgba(16,27,60,.18); }
+    .button-secondary { background: white; border: 1px solid var(--line); }
+    .hero-note { display: inline-block; padding: .45rem .9rem; border-radius: 11px; background: var(--lilac); font-size: .9rem; font-weight: 700; }
+    .wrap { width: min(1180px, calc(100% - 32px)); margin: 0 auto; }
+    .section { padding: 1.1rem 0 2rem; }
+    .section-heading { display: flex; align-items: end; justify-content: space-between; gap: 1rem; margin: 1.5rem 0 1rem; }
+    .section-heading h2 { margin: 0; font-size: clamp(1.7rem,3.5vw,2.5rem); }
+    .section-heading p { max-width: 560px; color: var(--muted); margin: 0; }
+    .number { color: #6574a8; font: 800 .82rem "DM Sans",sans-serif; letter-spacing: .12em; }
+    .card { border: 1px solid var(--line); border-radius: var(--radius); background: var(--white); box-shadow: var(--shadow); }
+    .intro-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+    .intro-card { padding: clamp(1.3rem,3vw,2rem); }
+    .intro-card.definition { background: linear-gradient(145deg,#fff 0%,#f0e8ff 100%); }
+    .intro-card p { color: #35435f; font-size: 1.05rem; margin-bottom: 0; }
+    .pill-row { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: 1rem; }
+    .pill { border-radius: 999px; padding: .4rem .7rem; background: rgba(255,255,255,.8); border: 1px solid rgba(100,114,150,.18); color: #344263; font-size: .8rem; font-weight: 700; }
+    .project-grid { display: grid; grid-template-columns: repeat(2,1fr); gap: 1rem; }
+    .project-card { padding: 1.25rem; transition: transform .18s ease; }
+    .project-card:hover { transform: translateY(-3px); }
+    .project-top { display: flex; align-items: center; gap: .85rem; margin-bottom: .45rem; }
+    .project-icon { flex: 0 0 auto; width: 48px; height: 48px; display: grid; place-items: center; border-radius: 15px; font-size: 1.55rem; }
+    .project-card h3 { margin: 0; font-size: 1.2rem; }
+    .project-card p { color: var(--muted); margin: .4rem 0 .7rem; }
+    .tags { display: flex; flex-wrap: wrap; gap: .35rem; }
+    .tags span { border-radius: 7px; background: #f1f4fa; padding: .25rem .5rem; font-size: .75rem; font-weight: 700; color: #485775; }
+    .blue-card { background: linear-gradient(135deg,#fff,var(--blue)); }
+    .lilac-card { background: linear-gradient(135deg,#fff,var(--lilac)); }
+    .mint-card { background: linear-gradient(135deg,#fff,var(--mint)); }
+    .yellow-card { background: linear-gradient(135deg,#fff,var(--yellow)); }
+    .peach-card { background: linear-gradient(135deg,#fff,var(--peach)); }
+    .pink-card { background: linear-gradient(135deg,#fff,var(--pink)); }
+    .table-wrap { overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; min-width: 740px; }
+    th,td { text-align: left; vertical-align: top; padding: .85rem .9rem; border-bottom: 1px solid #e8edf6; }
+    th { background: #e9f3ff; font: 800 .9rem Nunito,sans-serif; }
+    td { color: #374560; font-size: .91rem; }
+    tbody tr:last-child td { border-bottom: 0; }
+    .timeline { position: relative; margin: .5rem 0 0; padding: .5rem 0 .5rem 1rem; }
+    .timeline:before { content: ""; position: absolute; left: 13px; top: 18px; bottom: 18px; width: 3px; background: linear-gradient(var(--lilac),var(--blue),var(--mint),var(--yellow),var(--peach),var(--pink)); border-radius: 3px; }
+    .timeline-item { position: relative; display: grid; grid-template-columns: 75px 1fr; gap: 1rem; padding: .55rem 0 .7rem 2rem; }
+    .timeline-item:before { content: ""; position: absolute; left: 5px; top: 19px; width: 14px; height: 14px; border: 3px solid white; background: #7162b1; border-radius: 50%; box-shadow: 0 0 0 2px #c9c4e6; }
+    .month { align-self: start; text-align: center; border-radius: 999px; padding: .28rem .5rem; background: var(--lilac); font-weight: 900; }
+    .timeline-item:nth-child(2) .month { background: var(--blue); }
+    .timeline-item:nth-child(3) .month { background: var(--mint); }
+    .timeline-item:nth-child(4) .month { background: var(--yellow); }
+    .timeline-item:nth-child(5) .month { background: var(--peach); }
+    .timeline-item:nth-child(6) .month { background: var(--pink); }
+    .timeline-item strong { font-family: Nunito,sans-serif; }
+    .timeline-item p { margin: .1rem 0 0; color: var(--muted); }
+    .benefit-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: .8rem; }
+    .benefit { padding: 1.15rem; }
+    .benefit .emoji { font-size: 1.7rem; }
+    .benefit h3 { margin: .25rem 0 .35rem; font-size: 1.05rem; }
+    .benefit p { margin: 0; color: var(--muted); font-size: .91rem; }
+    .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; align-items: stretch; }
+    .panel { padding: clamp(1.2rem,2.7vw,1.7rem); }
+    .panel h3 { margin-bottom: .85rem; font-size: 1.25rem; }
+    .mapping { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: .45rem; margin: 1rem 0; }
+    .map-node { padding: .65rem .8rem; border-radius: 14px; border: 1px solid rgba(30,45,78,.12); font-weight: 800; text-align: center; }
+    .map-plus { font-weight: 900; color: #68769a; }
+    .note { margin: 0; color: var(--muted); text-align: center; font-size: .88rem; }
+    .chef { display: grid; justify-items: center; gap: .65rem; }
+    .chef-box { text-align: center; border-radius: 13px; padding: .6rem .8rem; border: 1px solid #bba3ed; background: #f1eaff; font-weight: 800; }
+    .chef-box small { display: block; font-weight: 500; }
+    .chef-head { background: #ffe4d8; border-color: #ffad8d; min-width: 190px; }
+    .chef-arrow { color: #6c7893; font-size: 1.2rem; line-height: .7; }
+    .sous-row { display: flex; flex-wrap: wrap; justify-content: center; gap: .45rem; }
+    .two-col .panel:last-child { background: linear-gradient(145deg,#fff,#f0eaff); }
+    .benefits-strip { background: linear-gradient(110deg,#fffdf2,#fff4c8); padding: 1.25rem; }
+    .benefits-strip .section-heading { margin-top: 0; }
+    .schedule-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: .8rem; }
+    .schedule { padding: 1.1rem; }
+    .schedule h3 { margin: 0 0 .35rem; font-size: 1.12rem; }
+    .schedule p { color: var(--muted); margin: 0; font-size: .92rem; }
+    .checklist { list-style: none; padding: 0; margin: 0; }
+    .checklist li { position: relative; padding: .38rem 0 .38rem 1.6rem; color: #36435e; }
+    .checklist li:before { content: "✓"; position: absolute; left: 0; top: .35rem; width: 1.15rem; height: 1.15rem; display: grid; place-items: center; border-radius: 50%; color: #fff; background: #57ad49; font-size: .75rem; font-weight: 900; }
+    .assessment-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+    .challenge-list { display: grid; gap: .4rem; }
+    .challenge { display: grid; grid-template-columns: minmax(150px,1fr) 30px minmax(170px,1.4fr); align-items: center; gap: .45rem; padding: .52rem .65rem; border-radius: 12px; background: rgba(255,255,255,.73); font-size: .9rem; }
+    .challenge span:first-child:before { content: "△"; color: #d54a4a; font-weight: 900; margin-right: .5rem; }
+    .challenge .arrow { color: #388e4b; font-weight: 900; text-align: center; }
+    .original { position: relative; }
+    .question { padding: .95rem 1rem; border-left: 4px solid #79aa60; background: rgba(255,255,255,.8); border-radius: 0 14px 14px 0; font-weight: 700; }
+    .subject-line { font-size: .88rem; font-weight: 800; color: #41506e; }
+    .resource-list { list-style: none; padding: 0; margin: 0; }
+    .resource-list li { padding: .43rem 0; border-bottom: 1px dashed #ead4df; color: #394661; }
+    .resource-list li:last-child { border: 0; }
+    .resource-list strong { color: var(--ink); }
+    .quote { position: relative; margin: .5rem 0 1rem; padding: clamp(1.5rem,4vw,2.5rem); text-align: center; border-radius: 35px; background: radial-gradient(ellipse at center,#e9ddff 0 55%,transparent 56%),#f8f9ff; font: 800 clamp(1.2rem,3vw,1.8rem)/1.45 Nunito,sans-serif; }
+    .quote:before { content: "“"; display: block; color: #8e74c8; font-size: 3rem; line-height: .8; }
+    .small-source { color: var(--muted); font-size: .85rem; text-align: center; margin-top: -1rem; }
+    footer { margin-top: 2.5rem; padding: 1.5rem 16px; background: var(--ink); color: #dbe4ff; text-align: center; font-size: .85rem; }
+    footer a { color: white; }
+    .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+    @media (max-width: 820px) {
+      .nav { align-items: flex-start; padding: .8rem 0; }
+      .menu-button { display: inline-block; }
+      .nav-links { display: none; position: absolute; top: 62px; left: 16px; right: 16px; padding: .6rem; flex-direction: column; align-items: stretch; background: white; border: 1px solid var(--line); border-radius: 16px; box-shadow: var(--shadow); }
+      .nav-links.open { display: flex; }
+      .nav-links a { padding: .75rem; }
+      .intro-grid,.two-col,.assessment-grid { grid-template-columns: 1fr; }
+      .project-grid { grid-template-columns: 1fr 1fr; }
+      .benefit-grid { grid-template-columns: repeat(2,1fr); }
+    }
+    @media (max-width: 560px) {
+      .hero { padding-top: 3.3rem; }
+      .project-grid,.benefit-grid,.schedule-grid { grid-template-columns: 1fr; }
+      .section-heading { align-items: flex-start; flex-direction: column; }
+      .timeline-item { grid-template-columns: 60px 1fr; gap: .65rem; }
+      .challenge { grid-template-columns: 1fr 24px 1.1fr; font-size: .82rem; }
+      .challenge span:first-child:before { margin-right: .25rem; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *,*::before,*::after { transition-duration: .01ms !important; animation-duration: .01ms !important; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="topbar">
+    <div class="nav">
+      <a class="brand" href="#top" aria-label="Interdisciplinary Projects home">
+        <span class="brand-mark" aria-hidden="true">IP</span>
+        <span>Middle School Projects</span>
+      </a>
+      <button class="menu-button" id="menuButton" aria-expanded="false" aria-controls="navLinks">Menu</button>
+      <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+        <a href="#overview">Overview</a>
+        <a href="#examples">Examples</a>
+        <a href="#learning">Learning</a>
+        <a href="#planning">Planning</a>
+        <a href="#resources">Resources</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="hero-inner">
+        <p class="eyebrow">A guide for middle school educators</p>
+        <h1><span class="gradient-text">Interdisciplinary Projects</span><br>in Middle School</h1>
+        <p class="hero-sub">Breaking down subject barriers and creating meaningful learning experiences.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#examples">Explore classroom examples ↓</a>
+          <a class="button button-secondary" href="#planning">See how to plan a project</a>
+        </div>
+        <p class="hero-note">Connect ideas. Build skills. Make learning matter.</p>
+      </div>
+    </section>
+
+    <div class="wrap">
+      <section class="section" id="overview">
+        <div class="section-heading">
+          <div><span class="number">01 / THE BIG IDEA</span><h2>What are interdisciplinary projects?</h2></div>
+          <p>Start with a meaningful question and let students draw on more than one subject to answer it.</p>
+        </div>
+        <div class="intro-grid">
+          <article class="card intro-card definition">
+            <h3>Learning across subject areas</h3>
+            <p>Projects that intentionally integrate knowledge and skills from two or more content areas to help students make meaningful connections, apply learning to real-world situations, and deepen their understanding.</p>
+            <div class="pill-row"><span class="pill">Meaningful connections</span><span class="pill">Real-world application</span><span class="pill">Deeper understanding</span></div>
+          </article>
+          <article class="card intro-card blue-card">
+            <h3>Why it fits middle school</h3>
+            <p>Students can explore interests, take responsibility, and show what they know in different ways. Collaboration across subjects gives them more opportunities to make learning relevant to their lives.</p>
+            <div class="pill-row"><span class="pill">Student voice</span><span class="pill">Choice</span><span class="pill">Collaboration</span></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="examples">
+        <div class="section-heading">
+          <div><span class="number">02 / IN PRACTICE</span><h2>Examples in middle school classrooms</h2></div>
+          <p>These projects combine academic skills around a shared topic or challenge.</p>
+        </div>
+        <div class="card table-wrap">
+          <table>
+            <thead><tr><th scope="col">Project</th><th scope="col">Content areas</th><th scope="col">What students do</th></tr></thead>
+            <tbody>
+              <tr><td>📖 <strong>Historical Journaling</strong></td><td>Social Studies &amp; ELA</td><td>Adopt historical personas and write historically accurate journal entries.</td></tr>
+              <tr><td>📷 <strong>Civil Rights Poetry</strong></td><td>Social Studies, ELA &amp; Art</td><td>Use historical events to inspire poetry and digital photography.</td></tr>
+              <tr><td>📊 <strong>Making the Grade</strong></td><td>Math &amp; ELA</td><td>Analyze school grading policies and present persuasive proposals.</td></tr>
+              <tr><td>💬 <strong>School Language Tours</strong></td><td>World Languages, ELA &amp; Technology</td><td>Create multilingual video tours of their school.</td></tr>
+              <tr><td>🔎 <strong>Forensics 101</strong></td><td>Math, Science, ELA, Art &amp; Technology</td><td>Solve a mystery using forensic evidence and multiple subject skills.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="section" id="portfolio">
+        <div class="section-heading">
+          <div><span class="number">03 / YEARLONG EXAMPLE</span><h2>The Historical Figure Portfolio</h2></div>
+          <p>A yearlong Social Studies and ELA collaboration (Haring, 2021).</p>
+        </div>
+        <div class="card panel">
+          <div class="timeline">
+            <div class="timeline-item"><span class="month">Oct</span><div><strong>Research</strong><p>Select a historical figure and develop research questions.</p></div></div>
+            <div class="timeline-item"><span class="month">Nov</span><div><strong>Informative Writing</strong><p>Organize research into an essay.</p></div></div>
+            <div class="timeline-item"><span class="month">Jan</span><div><strong>Argumentative Writing</strong><p>Investigate a related controversy.</p></div></div>
+            <div class="timeline-item"><span class="month">Feb</span><div><strong>Creative Writing</strong><p>Develop historical fiction based on an event.</p></div></div>
+            <div class="timeline-item"><span class="month">Apr</span><div><strong>Cross-Curricular Connections</strong><p>Explore art, science, or technology during the figure's lifetime.</p></div></div>
+            <div class="timeline-item"><span class="month">May</span><div><strong>History Celebration</strong><p>Present the figure's influence and reflect on learning.</p></div></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="learning">
+        <div class="card benefits-strip">
+          <div class="section-heading">
+            <div><span class="number">04 / STUDENT OUTCOMES</span><h2>How it improves learning</h2></div>
+            <p>Connecting disciplines supports both academic growth and skills students can carry beyond school.</p>
+          </div>
+          <div class="benefit-grid">
+            <article class="card benefit"><span class="emoji" aria-hidden="true">🧠</span><h3>Deeper understanding</h3><p>Connects ideas across subjects.</p></article>
+            <article class="card benefit"><span class="emoji" aria-hidden="true">💡</span><h3>Critical thinking</h3><p>Synthesizes information and solves problems.</p></article>
+            <article class="card benefit"><span class="emoji" aria-hidden="true">🧑‍🤝‍🧑</span><h3>Engagement &amp; autonomy</h3><p>Encourages creativity, exploration, and choice.</p></article>
+            <article class="card benefit"><span class="emoji" aria-hidden="true">🤝</span><h3>Collaboration</h3><p>Builds communication and teamwork skills.</p></article>
+            <article class="card benefit"><span class="emoji" aria-hidden="true">📚</span><h3>Academic skill development</h3><p>Strengthens research, writing, organization, and revision.</p></article>
+            <article class="card benefit"><span class="emoji" aria-hidden="true">🌐</span><h3>Real-world relevance</h3><p>Shows how knowledge can be applied outside of school.</p></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="teachers">
+        <div class="section-heading">
+          <div><span class="number">05 / TEACHER COLLABORATION</span><h2>What teachers need to know</h2></div>
+          <p>Find a natural meeting point between curriculum standards, then agree on how the team will work together.</p>
+        </div>
+        <div class="two-col">
+          <article class="card panel lilac-card">
+            <h3>Affinity mapping</h3>
+            <p>Use affinity mapping to find natural connections between curriculum standards.</p>
+            <div class="mapping" aria-label="Example of connected subject areas">
+              <span class="map-node" style="background:#eadcff">Social Studies</span><span class="map-plus">+</span><span class="map-node" style="background:#d9f4e7">ELA</span><span class="map-plus">+</span><span class="map-node" style="background:#fff1bf">Math</span>
+            </div>
+            <p class="note">Look for shared concepts, skills, and questions.</p>
+          </article>
+          <article class="card panel">
+            <h3>The Head Chef Model</h3>
+            <div class="chef">
+              <div class="chef-box chef-head">Head Chef<small>Project coordinator</small></div>
+              <span class="chef-arrow" aria-hidden="true">↓</span>
+              <div class="sous-row">
+                <div class="chef-box">Sous-Chef<small>Teacher A</small></div>
+                <div class="chef-box">Sous-Chef<small>Teacher B</small></div>
+                <div class="chef-box">Sous-Chef<small>Teacher C</small></div>
+              </div>
+              <p class="note">Collaborate with flexible roles and responsibilities.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="planning">
+        <div class="section-heading">
+          <div><span class="number">06 / GETTING STARTED</span><h2>Scheduling &amp; implementation</h2></div>
+          <p>Choose a structure that matches the project, the school calendar, and the team's available time.</p>
+        </div>
+        <div class="schedule-grid">
+          <article class="card schedule blue-card"><h3>🗓 Concurrent</h3><p>Work on the project simultaneously across subjects.</p></article>
+          <article class="card schedule mint-card"><h3>🔁 Periodic</h3><p>Move from one content area to another.</p></article>
+          <article class="card schedule yellow-card"><h3>🔀 Hybrid</h3><p>Combine simultaneous work and sequential instruction.</p></article>
+        </div>
+      </section>
+
+      <section class="section" id="assessment">
+        <div class="section-heading">
+          <div><span class="number">07 / SHOWING LEARNING</span><h2>Assessment opportunities</h2></div>
+          <p>Plan shared expectations while keeping room for evidence from each discipline.</p>
+        </div>
+        <div class="assessment-grid">
+          <article class="card panel blue-card"><h3>Collaborative assessment</h3>
+            <ul class="checklist"><li>Develop shared rubrics.</li><li>Grade initial samples together.</li><li>Divide remaining grading.</li><li>Record grades in both classes.</li></ul>
+          </article>
+          <article class="card panel pink-card"><h3>Other assessment examples</h3>
+            <ul class="checklist"><li>Research journals</li><li>Progress checkpoints</li><li>Peer feedback</li><li>Final portfolios</li><li>Presentations</li><li>Individual reflections</li></ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="original-project">
+        <div class="section-heading">
+          <div><span class="number">08 / ORIGINAL PROJECT IDEA</span><h2>Redesigning the middle school experience</h2></div>
+          <p>By students, for students: a school redesign project for the whole child.</p>
+        </div>
+        <article class="card panel mint-card original">
+          <h3>Essential question</h3>
+          <p class="question">How can we redesign our school to better support the academic, social, emotional, and physical needs of middle school students?</p>
+          <p class="subject-line">Integrates: Social Studies · Math · Science · ELA · Art · Technology · Health · World Languages</p>
+        </article>
+      </section>
+
+      <section class="section" id="challenges">
+        <div class="section-heading">
+          <div><span class="number">09 / PLAN FOR THE REALITIES</span><h2>Challenges &amp; solutions</h2></div>
+          <p>Anticipating common obstacles helps the team create a manageable plan.</p>
+        </div>
+        <article class="card panel peach-card">
+          <div class="challenge-list">
+            <div class="challenge"><span>Limited planning time</span><span class="arrow">→</span><span>Use PLCs and the Head Chef Model.</span></div>
+            <div class="challenge"><span>Different curriculum pacing</span><span class="arrow">→</span><span>Use periodic or hybrid scheduling.</span></div>
+            <div class="challenge"><span>Unequal teacher workloads</span><span class="arrow">→</span><span>Establish responsibilities early.</span></div>
+            <div class="challenge"><span>Difficulty grading</span><span class="arrow">→</span><span>Develop shared rubrics.</span></div>
+            <div class="challenge"><span>Student overwhelm</span><span class="arrow">→</span><span>Break into smaller assignments.</span></div>
+          </div>
+        </article>
+      </section>
+
+      <section class="section" id="resources">
+        <div class="section-heading">
+          <div><span class="number">10 / KEEP EXPLORING</span><h2>Resources for middle school teachers</h2></div>
+          <p>Examples and planning guides to help teachers develop interdisciplinary learning.</p>
+        </div>
+        <article class="card panel pink-card">
+          <ul class="resource-list">
+            <li><strong>American Federation of Teachers</strong> — Project examples and resources.</li>
+            <li><strong>Project Pals</strong> — Middle school project idea database.</li>
+            <li><strong>Edutopia (Historical Journaling)</strong> — Social Studies and ELA classroom example.</li>
+            <li><strong>Edutopia (Recipe for Interdisciplinary PBL)</strong> — Planning and collaboration strategies.</li>
+            <li><strong>AMLE (A Teaching Mosaic)</strong> — Middle level interdisciplinary practices.</li>
+            <li><strong>Edutopia (Month-to-Month Guide)</strong> — Long-term projects and collaborative assessment.</li>
+          </ul>
+        </article>
+      </section>
+
+      <section class="section" id="takeaway">
+        <div class="section-heading">
+          <div><span class="number">11 / REFLECTION</span><h2>My takeaway</h2></div>
+          <p>Interdisciplinary work can be flexible and collaborative while keeping learning connected to students' lives.</p>
+        </div>
+        <article class="card panel blue-card">
+          <ul class="checklist">
+            <li>I learned that interdisciplinary projects are flexible, collaborative, and adaptable to different content areas and schedules.</li>
+            <li>I would be very likely to implement one in my future classroom, starting with a collaboration with an ELA teacher.</li>
+            <li>Despite challenges, they are worth it because they give students ownership, foster meaningful connections, and make learning relevant.</li>
+          </ul>
+        </article>
+        <blockquote class="quote">Interdisciplinary projects give middle school students the opportunity to connect ideas, explore their interests, and use their learning to make a difference in the real world.</blockquote>
+        <p class="small-source">Historical Figure Portfolio example: Haring (2021).</p>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <p style="margin:0">Interdisciplinary Projects in Middle School · Designed as a practical guide for educators</p>
+  </footer>
+  <script>
+    const menuButton = document.getElementById("menuButton");
+    const navLinks = document.getElementById("navLinks");
+    menuButton.addEventListener("click", () => {
+      const isOpen = navLinks.classList.toggle("open");
+      menuButton.setAttribute("aria-expanded", String(isOpen));
+    });
+    navLinks.addEventListener("click", (event) => {
+      if (event.target.closest("a")) {
+        navLinks.classList.remove("open");
+        menuButton.setAttribute("aria-expanded", "false");
+      }
+    });
+  </script>
+</body>
+</html>
